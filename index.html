@@ -4,18 +4,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0C0D0F">
   <meta name="description"
-    content="Collin Vine is a 2x founder (Zirtual, Colony) and product leader, currently building early stage AI products at Google.">
+    content="Collin Vine is a product leader building early-stage applied AI at Google (Tapestry) and a 2x startup founder (Zirtual, Colony).">
   <title>Collin Vine</title>
+  <link rel="canonical" href="https://collinvine.com/">
 
   <!-- Open Graph / Social Media Meta Tags -->
   <meta property="og:title" content="Collin Vine">
   <meta property="og:description"
-    content="Collin Vine is a 2x founder (Zirtual, Colony) and product leader, currently building early stage AI products at Google.">
-  <meta property="og:image" content="https://collinvine.github.io/img/me.webp">
-  <meta property="og:url" content="https://collinvine.github.io/">
+    content="Product leader building early-stage applied AI at Google (Tapestry). Previously a 2x startup founder (Zirtual, Colony).">
+  <meta property="og:url" content="https://collinvine.com/">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-85YE9Q6EFF"></script>
@@ -27,89 +28,114 @@
     gtag('config', 'G-85YE9Q6EFF');
   </script>
 
-  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap"
     rel="stylesheet">
 
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="main.css?v=10">
+  <link rel="stylesheet" href="main.css?v=11">
 </head>
 
 <body>
+  <main class="page">
+    <div class="page-content">
+      <header class="site-header">
+        <h1>Collin Vine</h1>
+      </header>
 
-  <!-- Global Sticky Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="/" class="logo">COLLIN VINE</a>
-      <div class="social-icons">
-        <a href="https://x.com/collinvine" target="_blank" rel="noopener noreferrer" class="social-icon"
-          aria-label="X (formerly Twitter)">
-          <img src="img/icons/logo-black.png" alt="X" loading="lazy">
-        </a>
-        <a href="https://github.com/collinvine" target="_blank" rel="noopener noreferrer" class="social-icon"
-          aria-label="GitHub">
-          <img src="img/icons/github.png" alt="GitHub" loading="lazy">
-        </a>
-        <a href="https://www.linkedin.com/in/collinvine/" target="_blank" rel="noopener noreferrer" class="social-icon"
-          aria-label="LinkedIn">
-          <img src="img/icons/li.png" alt="LinkedIn" loading="lazy">
-        </a>
-        <a href="https://medium.com/@collinvine" target="_blank" rel="noopener noreferrer" class="social-icon"
-          aria-label="Medium">
-          <img src="img/icons/medium.png" alt="Medium" loading="lazy">
-        </a>
-        <a href="mailto:collinvine@gmail.com" class="social-icon" aria-label="Email">
-          <img src="img/icons/email.png" alt="Email" loading="lazy">
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <div class="container">
-
-      <!-- Hero Section -->
-      <section class="hero">
-        <div class="hero-grid">
-
-          <div class="hero-text">
-            <h1>Hey, I'm Collin.</h1>
-            <p class="hero-intro">
-              I'm a product manager at Google where I've been building applied AI products for the last several years.
-            </p>
-            <p class="hero-intro">
-              I'm currently working on <a href="https://x.company/projects/tapestry/" target="_blank"
-                rel="noopener noreferrer">Tapestry</a> which is Google's moonshot for the electrical grid. Before Google
-              I spent a decade as a founder of <a href="https://zirtual.com/" target="_blank"
-                rel="noopener noreferrer">Zirtual</a> and then <a href="https://colony.io/" target="_blank"
-                rel="noopener noreferrer">Colony</a>.
-            </p>
-            <p class="hero-intro highlight">
-              <span class="pointing-emoji"></span> That’s <span class="trigger" id="meTrigger" tabindex="0"
-                role="button" aria-label="Show me">me</span>
-              after receiving a $10k check for winning a startup pitch competition. Alternatively, you can see me in the
-              <span class="trigger" id="runTrigger" tabindex="0" role="button" aria-label="Show run">midst of a 25km
-                trail run</span>, <span class="trigger" id="halloweenTrigger" tabindex="0" role="button"
-                aria-label="Show halloween">hangin’ with my family in Halloween garb</span>, or a crumbshot of my <span
-                class="trigger" id="breadTrigger" tabindex="0" role="button" aria-label="Show bread">homemade
-                sourdough</span>.
-            </p>
-          </div>
-
-          <div class="image-container">
-            <img src="img/me.webp" alt="Collin Vine speaking on stage" class="hero-image" id="mainImage" loading="lazy">
-          </div>
-
-        </div>
+      <section class="intro" aria-label="Introduction">
+        <p class="intro-lead">
+          Product leader building early-stage applied AI at Google. Currently on
+          <a href="https://x.company/projects/tapestry/" target="_blank" rel="noopener noreferrer"
+            class="inline-link inline-link--strong">Tapestry</a>, X’s moonshot for the electrical grid.
+        </p>
+        <p class="intro-sub">
+          Before Google, I spent a decade founding and operating startups, first Zirtual and then Colony.
+        </p>
       </section>
 
-    </div>
-  </main>
+      <section class="background" aria-labelledby="background-heading">
+        <h2 id="background-heading" class="section-label">Background</h2>
 
-  <script src="code.js"></script>
+        <ul class="role-list">
+          <li class="role-row">
+            <div class="role-meta">
+              <div class="role-org">
+                <a href="https://x.company/projects/tapestry/" target="_blank" rel="noopener noreferrer"
+                  class="inline-link">Tapestry</a>
+              </div>
+              <div class="role-title">Product Manager</div>
+            </div>
+            <p class="role-desc">
+              Applying AI to model, plan, and modernize the electrical grid.
+            </p>
+          </li>
+
+          <li class="role-row">
+            <div class="role-meta">
+              <div class="role-org">Google Labs</div>
+              <div class="role-title">Product Manager</div>
+            </div>
+            <p class="role-desc">
+              Built 0-to-1 enterprise AI products inside Google’s early-stage incubator.
+            </p>
+          </li>
+
+          <li class="role-row">
+            <div class="role-meta">
+              <div class="role-org">YouTube</div>
+              <div class="role-title">Product Manager</div>
+            </div>
+            <p class="role-desc">
+              Led product for large-scale internal platforms, including data-labeling workflows powering YouTube’s ML classifiers.
+            </p>
+          </li>
+
+          <li class="role-row">
+            <div class="role-meta">
+              <div class="role-org">
+                <a href="https://colony.io/" target="_blank" rel="noopener noreferrer" class="inline-link">Colony</a>
+              </div>
+              <div class="role-title">Co-founder</div>
+            </div>
+            <p class="role-desc">
+              Led product and operations for a venture-backed startup rethinking reputation, incentives, and ownership for open source projects.
+            </p>
+          </li>
+
+          <li class="role-row">
+            <div class="role-meta">
+              <div class="role-org">
+                <a href="https://zirtual.com/" target="_blank" rel="noopener noreferrer" class="inline-link">Zirtual</a>
+              </div>
+              <div class="role-title">Co-founder</div>
+            </div>
+            <p class="role-desc">
+              Scaled a tech-enabled virtual assistant service from three founders to 400 employees.
+            </p>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <nav aria-label="Links" class="footer-links">
+        <a href="mailto:collinvine@gmail.com" class="ext-link">
+          <span>Email</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/collinvine/" target="_blank" rel="noopener noreferrer" class="ext-link">
+          <span>LinkedIn</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://github.com/collinvine" target="_blank" rel="noopener noreferrer" class="ext-link">
+          <span>GitHub</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+      <span class="footer-domain">collinvine.com</span>
+    </footer>
+  </main>
 </body>
 
 </html>
